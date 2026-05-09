@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101356"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- App Title -->
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Grama-Urja"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <!-- Zone Name -->
+    <TextView
+        android:id="@+id/tvZoneName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Zone: Not Selected"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp"/>
+
+    <!-- BIG Power Status Button -->
+    <Button
+        android:id="@+id/btnPowerStatus"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:text="POWER\nOFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E74C3C"
+        android:layout_marginTop="32dp"
+        android:elevation="8dp"/>
+
+    <!-- Last Updated Text -->
+    <TextView
+        android:id="@+id/tvLastUpdated"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No update yet"
+        android:textSize="16sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Exact Date and Time -->
+    <TextView
+        android:id="@+id/tvExactTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="13sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Who Updated -->
+    <TextView
+        android:id="@+id/tvUpdatedBy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="4dp"/>
+
+    <!-- Report Power ON Button -->
+    <Button
+        android:id="@+id/btnReportOn"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="POWER IS ON"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#27AE60"
+        android:layout_marginTop="32dp"/>
+
+    <!-- Report Power OFF Button -->
+    <Button
+        android:id="@+id/btnReportOff"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="POWER IS OFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E74C3C"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Bottom Buttons Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="24dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnSelectZone"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:text="Select Zone"
+            android:textSize="14sp"
+            android:backgroundTint="#9297c4"
+            android:textColor="#101356"
+            android:textStyle="bold"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnPumpTimer"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:layout_weight="1"
+            android:text="Pump Timer"
+            android:textSize="14sp"
+            android:backgroundTint="#9297c4"
+            android:textColor="#101356"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

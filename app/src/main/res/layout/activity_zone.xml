@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101356"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Your Zone"
+        android:textSize="26sp"
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose your village or transformer zone"
+        android:textSize="14sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Zone Buttons -->
+    <Button
+        android:id="@+id/btnZone1"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Village A — Zone 1"
+        android:textSize="18sp"
+        android:textColor="#101356"
+        android:backgroundTint="#9297c4"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnZone2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Village B — Zone 2"
+        android:textSize="18sp"
+        android:textColor="#101356"
+        android:backgroundTint="#9297c4"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnZone3"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Village C — Zone 3"
+        android:textSize="18sp"
+        android:textColor="#101356"
+        android:backgroundTint="#9297c4"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnZone4"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Village D — Zone 4"
+        android:textSize="18sp"
+        android:textColor="#101356"
+        android:backgroundTint="#9297c4"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnZone5"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Village E — Zone 5"
+        android:textSize="18sp"
+        android:textColor="#101356"
+        android:backgroundTint="#9297c4"
+        android:layout_marginBottom="32dp"/>
+
+
+    <!-- Currently Selected -->
+    <TextView
+        android:id="@+id/tvCurrentZone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Currently selected: None"
+        android:textSize="16sp"
+        android:textColor="#FFD700"
+        android:layout_gravity="center_horizontal"/>
+    <!-- Back to Home Button -->
+    <Button
+        android:id="@+id/btnBackHome"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Go Back"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A2E"
+        android:backgroundTint="#9297c4"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:elevation="6dp"/>
+
+
+</LinearLayout>
